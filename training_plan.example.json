@@ -1,0 +1,8 @@
+{
+  "goal": "10K race",
+  "target_pace_min_per_km": 5.30,
+  "run_days": ["monday", "wednesday", "saturday"],
+  "weekly_target_km": 20,
+  "plan_start_date": "2026-03-17",
+  "notes": "Building up from current fitness"
+}

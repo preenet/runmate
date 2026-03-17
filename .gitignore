@@ -1,0 +1,17 @@
+# User data - don't share personal workout data
+data/workouts.json
+data/aggregates.json
+data/processed.json
+data/training_plan.json
+
+# Keep the data directory with a placeholder
+!data/.gitkeep
+
+# Logs
+*.log
+cron.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
